@@ -36,11 +36,11 @@ export default function Header() {
               <h1 className="title_heading title-text">Hi! I&#39;m <b>Archie Goli.</b></h1>
               <hr />
               <div className="title_description title-text">
-                  <h4>I&#39;m a 2nd-year <b>Computer Science & Math undergraduate</b> studying at the <b>Georgia Institute of Technology.</b></h4>
+                  <h4>I&#39;m a <b>Computer Science & Math undergraduate</b> studying at the <b>Georgia Institute of Technology.</b></h4>
                   <br></br>
                   <h4>I&#39;m interested in exploring <b>Data Science, AI/ML, Web3,</b> and <b>Quantitative Finance</b> on a deep level.</h4>
                   <br></br>
-                  <h4>I enjoy <b>going on an outdoor run</b> and <b>playing the violin</b> in my free time!</h4>
+                  <h4>I enjoy <b>going on a run outdoors</b> and <b>playing the violin</b> in my free time!</h4>
                   <br></br>
               </div> 
           </div>

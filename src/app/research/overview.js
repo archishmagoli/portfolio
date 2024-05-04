@@ -37,12 +37,12 @@ export default function Overview() {
                     <ul>
                         <li className="course-name">I&#39;m a current member of the SensorNets subteam, and I work on <b>hardware-software interaction</b> with tools such as AWS, MSP-432 microcontroller series.</li>
                         <li className="course-name">Some of my ongoing projects include <b>power testing</b> and the deployment of <b>over-the-air (OTA) software updates.</b></li>
-                        <li><a>Publications:</a>
+                        { /** <li><a>Publications:</a>
                             <ul>
                                 <li className="course-name">Spring 2023 Smart Stadium VIP Team, &#34;The Smart Stadium Testbed for Sensing and Communication Systems,&#34; in <i>Submitted to the 2023 IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)</i>, 2023.</li>
                                 <li className="course-name"><a href="">Link to Paper (coming soon)</a></li>
                             </ul>
-                        </li>
+                        </li> **/ }
                     </ul>
                 </div>
 
