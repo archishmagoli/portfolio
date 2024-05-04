@@ -17,7 +17,7 @@ function Nav_bar() {
               <Nav.Link href="./">About Me</Nav.Link>
               <Nav.Link href="./projects">Projects</Nav.Link>
               <Nav.Link href="./research">Research</Nav.Link>
-              <Nav.Link href="https://drive.google.com/file/d/1VslEHZyZdrT2ovGxo3cdvAj7557fn7mi/view?usp=sharing">Resume</Nav.Link>
+              <Nav.Link href="https://drive.google.com/file/d/1-4bo82BUxInhqbYyMUPs875F3IbYmyiR/view?usp=sharing">Resume</Nav.Link>
               <Nav.Link className="last-link" href="./coursework">Coursework</Nav.Link>
             </Nav>
           </Navbar.Collapse>
