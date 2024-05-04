@@ -24,6 +24,17 @@ export default function Overview() {
                 <hr />
                 <h3 className="general-text"><b>Georgia Institute of Technology</b></h3>
                 <div className="general-text">
+                    <h5><i>Computer Science</i></h5>
+                    <ul>
+                        <li className="course-name"><b>CS 3600:</b> Introduction to Artificial Intelligence <i>(In Progress)</i></li>
+                        <li className="course-name"><b>CS 2200:</b> Computer Systems and Networks <i>(In Progress)</i></li>
+                        <li className="course-name"><b>CS 4400:</b> Introduction to Database Systems</li>
+                        <li className="course-name"><b>CS 3511:</b> Design and Analysis of Algorithms - Honors</li>
+                        <li className="course-name"><b>CS 2110:</b> Computer Organization and Programming <i></i></li>
+                        <li className="course-name"><b>CS 2340:</b> Objects and Design</li>
+                        <li className="course-name"><b>CS 1332:</b> Data Structures and Algorithms</li>
+                        <li className="course-name"><b>CS 1331:</b> Introduction to Object-Oriented Programming</li>
+                    </ul>
                     <h5><i>Mathematics</i></h5>
                     <ul>
                         <li className="course-name"><b>MATH 3235:</b> Probability Theory <i></i></li>
@@ -32,15 +43,6 @@ export default function Overview() {
                         <li className="course-name"><b>MATH 2106:</b> Foundations of Mathematical Proof</li>
                         <li className="course-name"><b>MATH 2551:</b> Multivariable Calculus</li>
                         <li className="course-name"><b>MATH 1554:</b> Linear Algebra</li>
-                    </ul>
-                    <h5><i>Computer Science</i></h5>
-                    <ul>
-                        <li className="course-name"><b>CS 3511:</b> Design and Analysis of Algorithms - Honors <i>(In Progress)</i></li>
-                        <li className="course-name"><b>CS 2200:</b> Computer Systems and Networks <i>(In Progress)</i></li>
-                        <li className="course-name"><b>CS 2110:</b> Computer Organization and Programming <i></i></li>
-                        <li className="course-name"><b>CS 2340:</b> Objects and Design</li>
-                        <li className="course-name"><b>CS 1332:</b> Data Structures and Algorithms</li>
-                        <li className="course-name"><b>CS 1331:</b> Introduction to Object-Oriented Programming</li>
                     </ul>
                 </div>
                 <h3 className="general-text"><b>Chattahoochee Technical College (Dual Enrollment)</b></h3>
