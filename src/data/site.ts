@@ -127,7 +127,7 @@ export const projects: Project[] = [
     title: "Project Falcon",
     emoji: "🦅",
     description:
-      "An ML pipeline for Verizon that detects birds and nests on cell towers. Led the tower identification subteam and proposed a multi-model R-CNN pipeline. (Break Through Tech Fellowship)",
+      "Worked with Verizon engineers to detect birds and nests on cell towers using computer vision. Led the tower identification subteam and proposed a multi-model R-CNN pipeline. (Break Through Tech Fellowship)",
     tags: ["Computer Vision", "R-CNN", "ResNet50"],
     href: "https://docs.google.com/presentation/d/1De3J5RU73_zgaJ0odViu-EzCGnG5bS6vOVUelW6KfCY/preview",
   },
