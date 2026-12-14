@@ -1,6 +1,25 @@
 # Developer Portfolio
 
-This is the code for my developer portfolio, built using the `Next.js` framework.
+A single-page portfolio built with Next.js and Tailwind CSS, deployed to GitHub Pages.
 
-- While it's a purely front-end project, I learned the basics of React and its associated frameworks with this small kickstarter project.
-- I've built my project using GitHub Pages. You can check it out here: https://archishmagoli.github.io/portfolio/
+## Run it locally
+
+```bash
+npm install
+npm run dev   # http://localhost:3000
+```
+
+## Editing content
+
+Everything on the page comes from `src/data/site.ts`:
+
+- **Experience**: add or remove an object in the `experience` array. Each one becomes a card on the timeline, in the order listed (newest first). Leave `period` empty to hide the date.
+- **Projects**: add or remove an object in `projects`. Each one becomes a card in the grid. Add `href` to make the card a link, and `highlight` for an award badge.
+- **Skills**: edit the `skills` list.
+- Empty a list and that section (and its nav link) disappears.
+
+The accent colour is `--color-accent` in `src/app/globals.css`.
+
+## Deploying
+
+Pushing to `main` builds the site and publishes it to GitHub Pages (`.github/workflows/deploy.yml`).
