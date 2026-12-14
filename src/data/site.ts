@@ -44,6 +44,7 @@ export type Experience = {
   period: string; // e.g. "Jun 2026 – Present"; leave empty to hide
   badge?: string;
   points: string[];
+  links?: { label: string; href: string }[];
   tags: string[];
 };
 
@@ -105,6 +106,36 @@ export const education: Education[] = [
     degree: "B.S. Computer Science, Minor in French",
     period: "May 2026",
     points: ["Specializations: Artificial Intelligence, Computer Networking", "GPA: 3.97/4.0"],
+  },
+];
+
+// Same shape as a job: `company` is the lab or team.
+export const research: Experience[] = [
+  {
+    company: "Technologies & International Development Lab",
+    logo: "/logos/georgia-tech.svg",
+    title: "Undergraduate Researcher",
+    period: "May 2023 – May 2026",
+    points: [
+      "Analyzed sentiment across 400,000+ social media posts to improve a health text-messaging initiative run by Emory Healthcare and the Morehouse School of Medicine.",
+    ],
+    tags: ["Python", "Sentiment Analysis", "Time Series", "Dash", "Plotly.js"],
+  },
+  {
+    company: "Smart Stadium",
+    logo: "/logos/georgia-tech.svg",
+    title: "Lead Undergraduate Researcher",
+    badge: "Best Paper Award",
+    period: "Jan 2023 – May 2025",
+    points: [
+      "Led the design and deployment of an IoT sensor network that measures fan \"hypeness\" at Georgia Tech's Bobby Dodd Stadium.",
+      "Published with the team in a Springer Nature journal and at the 2024 International Sports Analytics Conference (ISACE), where we won Best Paper.",
+    ],
+    links: [
+      { label: "Journal paper", href: "https://link.springer.com/article/10.1007/s42979-024-03633-3" },
+      { label: "Conference paper", href: "https://link.springer.com/chapter/10.1007/978-3-031-69073-0_3" },
+    ],
+    tags: ["IoT", "TCP/UDP", "Over-the-Air Updates", "Intel MCU"],
   },
 ];
 
