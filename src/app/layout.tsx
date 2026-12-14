@@ -6,7 +6,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: `${site.name} · Portfolio`,
-  description: site.tagline,
+  description: site.intro[0],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

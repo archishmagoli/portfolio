@@ -87,7 +87,11 @@ export default function Home() {
                 </p>
               </BlurFade>
               <BlurFade delay={STEP * 2}>
-                <p className="max-w-md text-lg leading-relaxed text-muted lg:max-w-xl lg:text-xl lg:leading-relaxed">{site.tagline}</p>
+                <div className="max-w-md space-y-3 text-lg leading-relaxed text-muted lg:max-w-xl lg:text-xl lg:leading-relaxed">
+                  {site.intro.map((p) => (
+                    <p key={p}>{p}</p>
+                  ))}
+                </div>
               </BlurFade>
               {site.location && (
                 <BlurFade delay={STEP * 3}>
