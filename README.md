@@ -14,6 +14,7 @@ npm run dev   # http://localhost:3000
 Everything on the page comes from `src/data/site.ts`:
 
 - **Experience**: add or remove an object in the `experience` array. Each one becomes a card on the timeline, in the order listed (newest first). Leave `period` empty to hide the date.
+- **Education**: edit the `education` array.
 - **Projects**: add or remove an object in `projects`. Each one becomes a card in the grid. Add `href` to make the card a link, and `highlight` for an award badge.
 - **Skills**: edit the `skills` list. Each group has a heading and its items.
 - Empty a list and that section (and its nav link) disappears.

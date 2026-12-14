@@ -7,6 +7,7 @@ import { site } from "@/data/site";
 const allLinks = [
   { id: "about", label: "About" },
   { id: "experience", label: "Experience" },
+  { id: "education", label: "Education" },
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
   { id: "contact", label: "Contact" },
@@ -46,7 +47,7 @@ export function Nav({ sections }: { sections: string[] }) {
           <a
             key={id}
             href={`#${id}`}
-            className={`hidden rounded-full px-3 py-1.5 text-sm transition-colors sm:block ${
+            className={`hidden rounded-full px-3 py-1.5 text-sm transition-colors md:block ${
               active === id ? "bg-white/[0.07] text-fg" : "text-muted hover:text-fg"
             }`}
           >

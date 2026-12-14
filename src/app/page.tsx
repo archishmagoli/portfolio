@@ -2,7 +2,7 @@ import { ArrowUpRight, Award, MapPin } from "lucide-react";
 import { BlurFade } from "@/components/blur-fade";
 import { Nav } from "@/components/nav";
 import { icons, type IconName } from "@/components/icons";
-import { experience, projects, site } from "@/data/site";
+import { education, experience, projects, site } from "@/data/site";
 
 const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const STEP = 0.05;
@@ -50,6 +50,7 @@ function Socials() {
 // Sections show up only when they have content, and are numbered in order.
 const sections = [
   experience.length > 0 && "experience",
+  education.length > 0 && "education",
   site.skills.length > 0 && "skills",
   projects.length > 0 && "projects",
   "contact",
@@ -92,7 +93,7 @@ export default function Home() {
                 <img
                   src={`${base}${site.avatar}`}
                   alt={site.name}
-                  className="relative size-24 rounded-full border border-white/10 object-cover sm:size-28"
+                  className="relative size-32 rounded-full border border-white/10 object-cover sm:size-50"
                 />
               </div>
             </BlurFade>
@@ -144,6 +145,34 @@ export default function Home() {
               </BlurFade>
             ))}
           </ol>
+        </section>}
+
+        {/* Education */}
+        {education.length > 0 && <section id="education" className="mt-24">
+          <BlurFade>
+            <SectionLabel index={num("education")}>Education</SectionLabel>
+          </BlurFade>
+          <div className="space-y-3">
+            {education.map((ed, i) => (
+              <BlurFade key={`${ed.school}-${i}`} delay={i * STEP}>
+                <div className="card p-5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                    <h3 className="font-medium">{ed.school}</h3>
+                    {ed.period && <span className="font-mono text-xs text-faint">{ed.period}</span>}
+                  </div>
+                  <p className="mt-0.5 text-sm text-accent-soft/80">{ed.degree}</p>
+                  {ed.points.length > 0 && <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-muted">
+                    {ed.points.map((p) => (
+                      <li key={p} className="flex gap-2">
+                        <span className="mt-2 size-1 shrink-0 rounded-full bg-faint" />
+                        {p}
+                      </li>
+                    ))}
+                  </ul>}
+                </div>
+              </BlurFade>
+            ))}
+          </div>
         </section>}
 
         {/* Skills */}

@@ -7,7 +7,7 @@ export const site = {
   tagline:
     "Hi! I'm an engineer and recent grad from Georgia Tech. I'm interested in AI/machine learning and distributed systems.",
   location: "Seattle, WA",
-  avatar: "/profile-pic.png",
+  avatar: "/profile-pic.jpg",
   email: "archishma.goli@gmail.com",
   resume:
     "https://drive.google.com/file/d/1EN2dLy02T6rfJcyk8KArn-0Alrzab-lP/view?usp=sharing",
@@ -59,7 +59,7 @@ export const experience: Experience[] = [
     tags: ["LLMs", "MCP", "Python", "AWS Lambda"],
   },
   {
-    company: "Amazon Web Services",
+    company: "Amazon Web Services (AWS)",
     title: "Software Development Engineer Intern",
     period: "Aug 2025 – Nov 2025",
     points: ["Created a CLI tool that helps internal teams onboard to our team's service."],
@@ -73,11 +73,27 @@ export const experience: Experience[] = [
     tags: ["AI agents"],
   },
   {
-    company: "Amazon Web Services",
+    company: "Amazon Web Services (AWS)",
     title: "Software Development Engineer Intern",
     period: "May 2024 – Aug 2024",
     points: ["Automated big data workflows that process enterprise accounts."],
     tags: ["Glue", "Spark", "EventBridge", "S3"],
+  },
+];
+
+export type Education = {
+  school: string;
+  degree: string;
+  period: string; // leave empty to hide
+  points: string[];
+};
+
+export const education: Education[] = [
+  {
+    school: "Georgia Institute of Technology",
+    degree: "B.S. Computer Science, Minor in French",
+    period: "May 2026",
+    points: ["Specializations: Artificial Intelligence, Computer Networking", "GPA: 3.97"],
   },
 ];
 
@@ -93,14 +109,14 @@ export const projects: Project[] = [
   {
     title: "Landfill Legends",
     description:
-      "An AI agent that takes the guesswork out of household waste. Scan or describe an item, and it explains how to dispose of it under local rules, with calendar reminders for pickup days. (Break Through Tech Agentic AI)",
+      "An AI agent that takes the guesswork out of household waste. Scan or describe an item, and it explains how to dispose of it under local rules, with calendar reminders for pickup days. (Break Through Tech Fellowship)",
     tags: ["Agents", "LangChain", "LangGraph"],
     href: "https://docs.google.com/presentation/d/1G_hVJzrnCDuELU3soQY0v4cL1-FpQ69EynyY8wLO23w/preview",
   },
   {
     title: "Project Falcon",
     description:
-      "An ML pipeline for Verizon that detects birds and nests on cell towers. Led the tower identification subteam and proposed a multi-model R-CNN pipeline. (Break Through Tech AI Studio)",
+      "An ML pipeline for Verizon that detects birds and nests on cell towers. Led the tower identification subteam and proposed a multi-model R-CNN pipeline. (Break Through Tech Fellowship)",
     tags: ["Computer vision", "R-CNN", "ResNet50"],
     href: "https://docs.google.com/presentation/d/1De3J5RU73_zgaJ0odViu-EzCGnG5bS6vOVUelW6KfCY/preview",
   },
