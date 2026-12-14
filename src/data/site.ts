@@ -75,7 +75,7 @@ export const experience: Experience[] = [
   {
     company: "Microsoft",
     logo: "/logos/microsoft.svg",
-    title: "Software Engineering Intern",
+    title: "Software Engineer Intern",
     period: "May 2025 – Aug 2025",
     points: ["Delivered enterprise AI features for agents on Microsoft Teams."],
     tags: ["AI Agents", "Experimentation", "Metrics Design", "Telemetry"],
