@@ -5,7 +5,7 @@ export const site = {
   initials: "AG",
   role: "Software Engineer",
   tagline:
-    "Hi! I'm an engineer and recent grad from Georgia Tech. I'm interested in AI/machine learning and distributed systems.",
+    "Hi! I'm a recent grad from Georgia Tech who's interested in AI, machine learning, and building systems that scale. Off the clock, I'm usually out on a run, watching the latest sci-fi movie, or learning to cook a new dish!",
   location: "Seattle, WA",
   avatar: "/profile-pic.jpg",
   email: "archishma.goli@gmail.com",
