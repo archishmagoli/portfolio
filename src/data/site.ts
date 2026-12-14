@@ -7,7 +7,7 @@ export const site = {
   // One paragraph per line. The first is also the description search engines show.
   intro: [
     "Hi! I'm a recent grad from Georgia Tech who's interested in AI, machine learning, and building systems that scale.",
-    "Off the clock, I'm usually out on a run, watching the latest sci-fi movie, or learning to cook a new dish!",
+    "Off the clock, I'm usually out on a run, watching the latest sci-fi movie, or learning to cook a new dish :)",
   ],
   location: "Seattle, WA",
   avatar: "/profile-pic.jpg",
@@ -104,7 +104,7 @@ export const education: Education[] = [
     logo: "/logos/georgia-tech.svg",
     degree: "B.S. Computer Science, Minor in French",
     period: "May 2026",
-    points: ["Specializations: Artificial Intelligence, Computer Networking", "GPA: 3.97"],
+    points: ["Specializations: Artificial Intelligence, Computer Networking", "GPA: 3.97/4.0"],
   },
 ];
 
