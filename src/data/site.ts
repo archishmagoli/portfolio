@@ -1,35 +1,43 @@
 // All of the site's content lives here. Edit this file to update the page.
-// Lines marked TODO are placeholders to fill in.
 
 export const site = {
   name: "Archie Goli",
   initials: "AG",
   role: "Software Engineer",
   tagline:
-    "I build things at scale that solve real problems for customers.",
-  location: "", // TODO: e.g. "Seattle, WA"
+    "Hi! I'm an engineer and recent grad from Georgia Tech. I'm interested in AI/machine learning and distributed systems.",
+  location: "Seattle, WA",
   avatar: "/profile-pic.png",
   email: "archishma.goli@gmail.com",
   resume:
-    "https://drive.google.com/file/d/15mAtStu9Rzl2g4MFhTz3-qiHscIpqTVm/view?usp=sharing", // TODO: link your current resume
+    "https://drive.google.com/file/d/1EN2dLy02T6rfJcyk8KArn-0Alrzab-lP/view?usp=sharing",
   socials: [
     { label: "GitHub", href: "https://github.com/archishmagoli", icon: "github" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/archishma-goli/", icon: "linkedin" },
     { label: "Email", href: "mailto:archishma.goli@gmail.com", icon: "mail" },
   ],
-  about: [
-    "I'm interested in AI and machine learning, and I'm digging into distributed systems: building things at scale that directly impact the people using them. I studied Computer Science and Math at Georgia Tech. Outside of work, you'll find me on a run or playing the violin.",
-  ],
+  contact:
+    "Always happy to chat, whether it's about AI, something you're building, or just to say hi.",
   skills: [
-    "Python", "TypeScript", "Java", "React", "Next.js", "AWS", "SQL",
-    "LLMs & agents", "PyTorch", "Data pipelines",
-  ], // TODO: adjust to taste
+    {
+      group: "Programming & Development",
+      items: ["Python", "TypeScript", "JavaScript", "Java", "SQL", "C/C++", "Flask", "REST APIs"],
+    },
+    {
+      group: "AI, ML & Data",
+      items: ["LLMs & agents", "MCP", "LangChain", "LangGraph", "PyTorch", "TensorFlow", "Keras", "scikit-learn", "pandas"],
+    },
+    {
+      group: "Infrastructure & Platforms",
+      items: ["AWS", "Microsoft Azure", "Docker", "Linux", "Git/GitHub", "MySQL", "MongoDB"],
+    },
+  ],
 };
 
 export type Experience = {
   company: string;
   title: string;
-  period: string; // TODO: fill in dates, e.g. "Jun 2025 – Present"
+  period: string; // e.g. "Jun 2026 – Present"; leave empty to hide
   badge?: string;
   points: string[];
   tags: string[];
@@ -39,37 +47,37 @@ export const experience: Experience[] = [
   {
     company: "Microsoft",
     title: "Software Engineer",
-    period: "Present", // TODO: add start month, e.g. "Jul 2026 – Present"
-    points: [],
-    tags: [],
+    period: "Jun 2026 – Present",
+    points: ["Building agents and evals for Microsoft Teams."],
+    tags: ["AI agents", "Evals"],
   },
   {
     company: "Lockchain",
-    title: "Software Engineering Intern",
-    period: "", // TODO: e.g. "May 2025 – Aug 2025" (hidden until filled in)
-    points: ["Built an LLM-powered chatbot end to end, used by enterprise clients."],
-    tags: ["LLMs", "AWS", "OpenAI"],
+    title: "Engineering Intern",
+    period: "Jan 2026 – Apr 2026",
+    points: ["Developed an AI chatbot, plus a custom MCP server and the tools that connect to it."],
+    tags: ["LLMs", "MCP", "Python", "AWS Lambda"],
+  },
+  {
+    company: "Amazon Web Services",
+    title: "Software Development Engineer Intern",
+    period: "Aug 2025 – Nov 2025",
+    points: ["Created a CLI tool that helps internal teams onboard to our team's service."],
+    tags: ["TypeScript", "AWS SDK", "Developer tools"],
   },
   {
     company: "Microsoft",
     title: "Software Engineering Intern",
-    period: "", // TODO: e.g. "May 2025 – Aug 2025" (hidden until filled in)
-    points: ["Built AI features for Microsoft Teams."],
+    period: "May 2025 – Aug 2025",
+    points: ["Delivered enterprise AI features for agents in Microsoft Teams."],
     tags: ["AI agents"],
   },
   {
     company: "Amazon Web Services",
     title: "Software Development Engineer Intern",
-    period: "", // TODO: e.g. "May 2025 – Aug 2025" (hidden until filled in)
-    points: ["Designed and shipped an internal CLI tool for service onboarding."],
-    tags: ["Developer tools"],
-  },
-  {
-    company: "Amazon Web Services",
-    title: "Software Development Engineer Intern",
-    period: "", // TODO: e.g. "May 2025 – Aug 2025" (hidden until filled in)
-    points: ["Cut a production data pipeline's runtime from 24 hours to 6."],
-    tags: ["Glue", "Lambda", "SQS"],
+    period: "May 2024 – Aug 2024",
+    points: ["Automated big data workflows that process enterprise accounts."],
+    tags: ["Glue", "Spark", "EventBridge", "S3"],
   },
 ];
 
@@ -83,12 +91,18 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Restaurant Review Prediction",
+    title: "Landfill Legends",
     description:
-      "Predicts a user's restaurant rating from their review history. Compared logistic regression, a custom neural network and XGBoost, reaching 94% accuracy.",
-    tags: ["Python", "XGBoost", "PyTorch"],
-    highlight: "Best Undergraduate Project",
-    href: "", // TODO: repo link
+      "An AI agent that takes the guesswork out of household waste. Scan or describe an item, and it explains how to dispose of it under local rules, with calendar reminders for pickup days. (Break Through Tech Agentic AI)",
+    tags: ["Agents", "LangChain", "LangGraph"],
+    href: "https://docs.google.com/presentation/d/1G_hVJzrnCDuELU3soQY0v4cL1-FpQ69EynyY8wLO23w/preview",
+  },
+  {
+    title: "Project Falcon",
+    description:
+      "An ML pipeline for Verizon that detects birds and nests on cell towers. Led the tower identification subteam and proposed a multi-model R-CNN pipeline. (Break Through Tech AI Studio)",
+    tags: ["Computer vision", "R-CNN", "ResNet50"],
+    href: "https://docs.google.com/presentation/d/1De3J5RU73_zgaJ0odViu-EzCGnG5bS6vOVUelW6KfCY/preview",
   },
   {
     title: "QuakeCaster",
@@ -98,15 +112,11 @@ export const projects: Project[] = [
     href: "https://github.com/archishmagoli/QuakeCaster",
   },
   {
-    title: "Cell Tower Wildlife Detection",
+    title: "Restaurant Review Prediction",
     description:
-      "An ML pipeline for Verizon that detects birds and nests on cell towers. Led the tower identification subteam and proposed a multi-model R-CNN pipeline. (Break Through Tech AI Studio)",
-    tags: ["Computer vision", "R-CNN", "ResNet50"],
-  },
-  {
-    title: "Waste Disposal Assistant",
-    description:
-      "Scan an item or describe it, and the agent explains how to dispose of it under local rules, with calendar reminders for pickup days. (Break Through Tech Agentic AI)",
-    tags: ["Agents", "Expo", "Render"],
+      "Predicts a user's restaurant rating from their review history. Compared logistic regression, a custom neural network and XGBoost, reaching 94% accuracy.",
+    tags: ["Python", "XGBoost", "Keras"],
+    highlight: "Best Undergraduate Project",
+    href: "https://docs.google.com/presentation/d/19QnCvYBqIyuB1zCnntIupPnlAl4IXbv5kkwTIqHT8a8/preview",
   },
 ];

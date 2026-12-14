@@ -4,6 +4,8 @@ import { motion, useReducedMotion } from "motion/react";
 import type { ReactNode } from "react";
 
 // Fades and un-blurs its children as they scroll into view.
+// With reduced motion they appear instantly. The markup must stay the same either way:
+// the static HTML starts hidden, so rendering a plain div here would leave it invisible.
 export function BlurFade({
   children,
   delay = 0,
@@ -14,14 +16,13 @@ export function BlurFade({
   className?: string;
 }) {
   const reduce = useReducedMotion();
-  if (reduce) return <div className={className}>{children}</div>;
   return (
     <motion.div
       className={className}
       initial={{ opacity: 0, y: 8, filter: "blur(6px)" }}
       whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
       viewport={{ once: true, margin: "-40px" }}
-      transition={{ duration: 0.5, delay, ease: "easeOut" }}
+      transition={reduce ? { duration: 0 } : { duration: 0.5, delay, ease: "easeOut" }}
     >
       {children}
     </motion.div>

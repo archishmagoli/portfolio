@@ -101,13 +101,6 @@ export default function Home() {
           <BlurFade delay={STEP * 4} className="mt-8">
             <Socials />
           </BlurFade>
-
-          <BlurFade delay={STEP * 5} className="mt-12 space-y-4 text-[15px] leading-relaxed text-muted">
-            {site.about.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
-          </BlurFade>
-
         </section>
 
         {/* Experience */}
@@ -158,12 +151,20 @@ export default function Home() {
           <BlurFade>
             <SectionLabel index={num("skills")}>Skills</SectionLabel>
           </BlurFade>
-          <div className="flex flex-wrap gap-2">
-            {site.skills.map((s, i) => (
-              <BlurFade key={s} delay={i * 0.03}>
-                <span className="block rounded-lg border border-line bg-white/[0.03] px-3 py-1.5 text-sm text-muted transition hover:border-accent/40 hover:text-fg">
-                  {s}
-                </span>
+          <div className="space-y-6">
+            {site.skills.map(({ group, items }, i) => (
+              <BlurFade key={group} delay={i * STEP}>
+                <h3 className="mb-3 text-sm font-medium">{group}</h3>
+                <ul className="flex flex-wrap gap-2">
+                  {items.map((s) => (
+                    <li
+                      key={s}
+                      className="rounded-lg border border-line bg-white/[0.03] px-3 py-1.5 text-sm text-muted"
+                    >
+                      {s}
+                    </li>
+                  ))}
+                </ul>
               </BlurFade>
             ))}
           </div>
@@ -215,9 +216,9 @@ export default function Home() {
           <BlurFade delay={STEP}>
             <div className="card overflow-hidden p-8 text-center">
               <div className="pointer-events-none absolute inset-x-0 -top-24 mx-auto h-48 w-2/3 rounded-full bg-accent/20 blur-3xl" />
-              <h3 className="relative text-2xl font-semibold tracking-tight">Let&apos;s talk</h3>
+              <h3 className="relative text-2xl font-semibold tracking-tight">Let&apos;s connect!</h3>
               <p className="relative mx-auto mt-2 max-w-sm text-sm text-muted">
-                Always happy to chat about AI, developer tools, or what you&apos;re building.
+                {site.contact}
               </p>
               <div className="relative mt-6 flex flex-wrap justify-center gap-2">
                 <a
