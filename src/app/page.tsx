@@ -19,8 +19,19 @@ function SectionLabel({ index, children }: { index: string; children: React.Reac
 
 function Tag({ children }: { children: React.ReactNode }) {
   return (
-    <span className="rounded-md border border-line bg-white/[0.03] px-2 py-0.5 font-mono text-[11px] text-muted">
+    <span className="rounded-md border border-accent/20 bg-accent/10 px-2 py-0.5 font-mono text-xs text-accent-soft">
       {children}
+    </span>
+  );
+}
+
+// Decorative: the name is always next to it, so the alt text is empty.
+function Logo({ src }: { src?: string }) {
+  if (!src) return null;
+  return (
+    <span className="grid size-10 shrink-0 place-items-center rounded-lg border border-line bg-white/[0.04]">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={`${base}${src}`} alt="" className="size-6 object-contain" />
     </span>
   );
 }
@@ -61,13 +72,13 @@ export default function Home() {
   return (
     <>
       <Nav sections={sections} />
-      <main className="mx-auto max-w-2xl px-5 pt-32 pb-24 sm:px-6">
+      <main className="mx-auto max-w-2xl px-5 lg:max-w-4xl pt-32 pb-24 sm:px-6">
         {/* About */}
         <section id="about">
-          <div className="flex items-start justify-between gap-6">
+          <div className="flex flex-col-reverse items-start gap-6 sm:flex-row sm:items-center sm:justify-between lg:gap-12">
             <div className="space-y-3">
               <BlurFade>
-                <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">{site.name}</h1>
+                <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">{site.name}</h1>
               </BlurFade>
               <BlurFade delay={STEP}>
                 <p className="inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/10 px-3 py-1 font-mono text-xs text-accent-soft">
@@ -76,7 +87,7 @@ export default function Home() {
                 </p>
               </BlurFade>
               <BlurFade delay={STEP * 2}>
-                <p className="max-w-md text-lg leading-relaxed text-muted">{site.tagline}</p>
+                <p className="max-w-md text-lg leading-relaxed text-muted lg:max-w-xl lg:text-xl lg:leading-relaxed">{site.tagline}</p>
               </BlurFade>
               {site.location && (
                 <BlurFade delay={STEP * 3}>
@@ -88,12 +99,12 @@ export default function Home() {
             </div>
             <BlurFade delay={STEP * 2} className="shrink-0">
               <div className="relative">
-                <div className="absolute -inset-1 rounded-full bg-gradient-to-br from-accent to-transparent opacity-60 blur-md" />
+                <div className="absolute -inset-1 rounded-full bg-accent opacity-40 blur-lg" />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={`${base}${site.avatar}`}
                   alt={site.name}
-                  className="relative size-32 rounded-full border border-white/10 object-cover sm:size-50"
+                  className="relative size-32 rounded-full object-cover ring-3 ring-accent sm:size-50 lg:size-60"
                 />
               </div>
             </BlurFade>
@@ -113,20 +124,25 @@ export default function Home() {
             {experience.map((job, i) => (
               <BlurFade key={`${job.company}-${i}`} delay={i * STEP}>
                 <li className="card p-5">
-                  <span className="absolute top-6 -left-[29px] size-2.5 rounded-full border-2 border-bg bg-accent ring-4 ring-accent/15" />
-                  <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                    <h3 className="font-medium">
-                      {job.company}
-                      {job.badge && (
-                        <span className="ml-2 rounded bg-accent/10 px-1.5 py-0.5 align-middle font-mono text-[10px] text-accent-soft">
-                          {job.badge}
-                        </span>
-                      )}
-                    </h3>
-                    {job.period && <span className="font-mono text-xs text-faint">{job.period}</span>}
+                  <span className="absolute top-6 -left-[1.8125rem] size-2.5 rounded-full border-2 border-bg bg-accent ring-4 ring-accent/15" />
+                  <div className="flex items-center gap-3">
+                    <Logo src={job.logo} />
+                    <div className="min-w-0 flex-1">
+                      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                        <h3 className="font-medium">
+                          {job.company}
+                          {job.badge && (
+                            <span className="ml-2 rounded bg-accent/10 px-1.5 py-0.5 align-middle font-mono text-xs text-accent-soft">
+                              {job.badge}
+                            </span>
+                          )}
+                        </h3>
+                        {job.period && <span className="font-mono text-xs text-faint">{job.period}</span>}
+                      </div>
+                      <p className="mt-0.5 text-sm text-accent-soft/80">{job.title}</p>
+                    </div>
                   </div>
-                  <p className="mt-0.5 text-sm text-accent-soft/80">{job.title}</p>
-                  {job.points.length > 0 && <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-muted">
+                  {job.points.length > 0 && <ul className="mt-3 space-y-1.5 text-[0.9375rem] leading-relaxed text-muted">
                     {job.points.map((p) => (
                       <li key={p} className="flex gap-2">
                         <span className="mt-2 size-1 shrink-0 rounded-full bg-faint" />
@@ -156,12 +172,17 @@ export default function Home() {
             {education.map((ed, i) => (
               <BlurFade key={`${ed.school}-${i}`} delay={i * STEP}>
                 <div className="card p-5">
-                  <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                    <h3 className="font-medium">{ed.school}</h3>
-                    {ed.period && <span className="font-mono text-xs text-faint">{ed.period}</span>}
+                  <div className="flex items-center gap-3">
+                    <Logo src={ed.logo} />
+                    <div className="min-w-0 flex-1">
+                      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                        <h3 className="font-medium">{ed.school}</h3>
+                        {ed.period && <span className="font-mono text-xs text-faint">{ed.period}</span>}
+                      </div>
+                      <p className="mt-0.5 text-sm text-accent-soft/80">{ed.degree}</p>
+                    </div>
                   </div>
-                  <p className="mt-0.5 text-sm text-accent-soft/80">{ed.degree}</p>
-                  {ed.points.length > 0 && <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-muted">
+                  {ed.points.length > 0 && <ul className="mt-3 space-y-1.5 text-[0.9375rem] leading-relaxed text-muted">
                     {ed.points.map((p) => (
                       <li key={p} className="flex gap-2">
                         <span className="mt-2 size-1 shrink-0 rounded-full bg-faint" />
@@ -214,17 +235,20 @@ export default function Home() {
                     className="card group flex h-full flex-col p-5"
                   >
                     <div className="flex items-start justify-between gap-3">
-                      <h3 className="font-medium">{p.title}</h3>
+                      <h3 className="font-medium">
+                        {p.emoji && <span aria-hidden className="mr-2">{p.emoji}</span>}
+                        {p.title}
+                      </h3>
                       {p.href && (
                         <ArrowUpRight className="size-4 shrink-0 text-faint transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent" />
                       )}
                     </div>
                     {p.highlight && (
-                      <p className="mt-2 inline-flex w-fit items-center gap-1 rounded-full bg-accent/10 px-2 py-0.5 text-[11px] text-accent-soft">
+                      <p className="mt-2 inline-flex w-fit items-center gap-1 rounded-full bg-accent/10 px-2 py-0.5 text-xs text-accent-soft">
                         <Award className="size-3" /> {p.highlight}
                       </p>
                     )}
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{p.description}</p>
+                    <p className="mt-2 flex-1 text-[0.9375rem] leading-relaxed text-muted">{p.description}</p>
                     <div className="mt-4 flex flex-wrap gap-1.5">
                       {p.tags.map((t) => (
                         <Tag key={t}>{t}</Tag>

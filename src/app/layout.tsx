@@ -5,7 +5,7 @@ import { site } from "@/data/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: `${site.name} · ${site.role}`,
+  title: `${site.name} · Portfolio`,
   description: site.tagline,
 };
 

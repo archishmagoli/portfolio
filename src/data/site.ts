@@ -36,6 +36,7 @@ export const site = {
 
 export type Experience = {
   company: string;
+  logo?: string; // file in public/logos
   title: string;
   period: string; // e.g. "Jun 2026 – Present"; leave empty to hide
   badge?: string;
@@ -46,43 +47,49 @@ export type Experience = {
 export const experience: Experience[] = [
   {
     company: "Microsoft",
+    logo: "/logos/microsoft.svg",
     title: "Software Engineer",
     period: "Jun 2026 – Present",
     points: ["Building agents and evals for Microsoft Teams."],
-    tags: ["AI agents", "Evals"],
+    tags: ["AI Agents", "Extensibility", "Agent Evaluation", "Time-Series Monitoring"],
   },
   {
     company: "Lockchain",
+    logo: "/logos/lockchain.svg",
     title: "Engineering Intern",
     period: "Jan 2026 – Apr 2026",
-    points: ["Developed an AI chatbot, plus a custom MCP server and the tools that connect to it."],
-    tags: ["LLMs", "MCP", "Python", "AWS Lambda"],
+    points: ["Developed an AI chatbot and a custom MCP server with 10+ tools for risk analysis."],
+    tags: ["Python", "AWS Lambda", "LLMs", "MCP", "Streamlit"],
   },
   {
     company: "Amazon Web Services (AWS)",
+    logo: "/logos/aws.svg",
     title: "Software Development Engineer Intern",
     period: "Aug 2025 – Nov 2025",
     points: ["Created a CLI tool that helps internal teams onboard to our team's service."],
-    tags: ["TypeScript", "AWS SDK", "Developer tools"],
+    tags: ["TypeScript", "Minimist", "AWS SDK", "CloudWatch"],
   },
   {
     company: "Microsoft",
+    logo: "/logos/microsoft.svg",
     title: "Software Engineering Intern",
     period: "May 2025 – Aug 2025",
     points: ["Delivered enterprise AI features for agents in Microsoft Teams."],
-    tags: ["AI agents"],
+    tags: ["AI Agents", "Experimentation", "Metrics Design", "Telemetry"],
   },
   {
     company: "Amazon Web Services (AWS)",
+    logo: "/logos/aws.svg",
     title: "Software Development Engineer Intern",
     period: "May 2024 – Aug 2024",
     points: ["Automated big data workflows that process enterprise accounts."],
-    tags: ["Glue", "Spark", "EventBridge", "S3"],
+    tags: ["Python", "TypeScript", "AWS Glue", "EventBridge", "S3", "AWS CDK"],
   },
 ];
 
 export type Education = {
   school: string;
+  logo?: string;
   degree: string;
   period: string; // leave empty to hide
   points: string[];
@@ -91,6 +98,7 @@ export type Education = {
 export const education: Education[] = [
   {
     school: "Georgia Institute of Technology",
+    logo: "/logos/georgia-tech.svg",
     degree: "B.S. Computer Science, Minor in French",
     period: "May 2026",
     points: ["Specializations: Artificial Intelligence, Computer Networking", "GPA: 3.97"],
@@ -99,6 +107,7 @@ export const education: Education[] = [
 
 export type Project = {
   title: string;
+  emoji?: string;
   description: string;
   tags: string[];
   href?: string;
@@ -108,6 +117,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     title: "Landfill Legends",
+    emoji: "♻️",
     description:
       "An AI agent that takes the guesswork out of household waste. Scan or describe an item, and it explains how to dispose of it under local rules, with calendar reminders for pickup days. (Break Through Tech Fellowship)",
     tags: ["Agents", "LangChain", "LangGraph"],
@@ -115,20 +125,23 @@ export const projects: Project[] = [
   },
   {
     title: "Project Falcon",
+    emoji: "🦅",
     description:
       "An ML pipeline for Verizon that detects birds and nests on cell towers. Led the tower identification subteam and proposed a multi-model R-CNN pipeline. (Break Through Tech Fellowship)",
-    tags: ["Computer vision", "R-CNN", "ResNet50"],
+    tags: ["Computer Vision", "R-CNN", "ResNet50"],
     href: "https://docs.google.com/presentation/d/1De3J5RU73_zgaJ0odViu-EzCGnG5bS6vOVUelW6KfCY/preview",
   },
   {
     title: "QuakeCaster",
+    emoji: "🌎",
     description:
       "A fully automated earthquake lab simulation that re-enacts strike-slip faults. Used by 150+ students each semester in Georgia Tech's Earth and Atmospheric Sciences labs.",
-    tags: ["Hardware", "Python", "System design"],
+    tags: ["Hardware", "Python", "System Design"],
     href: "https://github.com/archishmagoli/QuakeCaster",
   },
   {
     title: "Restaurant Review Prediction",
+    emoji: "🍽️",
     description:
       "Predicts a user's restaurant rating from their review history. Compared logistic regression, a custom neural network and XGBoost, reaching 94% accuracy.",
     tags: ["Python", "XGBoost", "Keras"],

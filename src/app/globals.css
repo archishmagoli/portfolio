@@ -5,8 +5,8 @@
   --color-bg: #08090c;
   --color-surface: #0e1015;
   --color-fg: #eef1f6;
-  --color-muted: #8b93a3;
-  --color-faint: #5a6170;
+  --color-muted: #a3abba;
+  --color-faint: #7f8796;
   --color-line: rgb(255 255 255 / 0.08);
   --color-accent: #4f8cff;
   --color-accent-soft: #9cc0ff;
@@ -16,6 +16,8 @@
 }
 
 html {
+  /* Text and spacing grow with the screen: 16px up to 1024px wide, 20px at 1920px, 21px at most. */
+  font-size: clamp(100%, 71.5% + 0.446vw, 131.25%);
   scroll-behavior: smooth;
   scroll-padding-top: 6rem;
   color-scheme: dark;
@@ -39,8 +41,8 @@ body {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(60rem 30rem at 50% -10%, rgb(79 140 255 / 0.18), transparent 70%),
-    radial-gradient(30rem 20rem at 85% 10%, rgb(120 90 255 / 0.08), transparent 70%);
+    radial-gradient(70rem 36rem at 50% -10%, color-mix(in srgb, var(--color-accent) 20%, transparent), transparent 70%),
+    radial-gradient(40rem 28rem at 88% 12%, color-mix(in srgb, var(--color-accent) 9%, transparent), transparent 70%);
 }
 .backdrop::after {
   content: "";
