@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
   output: "export",
   basePath,
   images: { unoptimized: true },
+  // Upgrade Next.js deliberately rather than via AI-tool reminders in AGENTS.md.
+  experimental: { agentUpgrade: false },
 };
 
 export default nextConfig;
