@@ -69,7 +69,7 @@ export const experience: Experience[] = [
     logo: "/logos/aws.svg",
     title: "Software Development Engineer Intern",
     period: "Aug 2025 – Nov 2025",
-    points: ["Created a CLI tool that helps internal teams onboard to our team's service."],
+    points: ["Created a self-diagnostic CLI tool that streamlines service onboarding for internal teams."],
     tags: ["TypeScript", "Minimist", "AWS SDK", "CloudWatch"],
   },
   {
