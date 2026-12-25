@@ -13,7 +13,7 @@ export const site = {
   avatar: "/profile-pic.jpg",
   email: "archishma.goli@gmail.com",
   resume:
-    "https://drive.google.com/file/d/1EN2dLy02T6rfJcyk8KArn-0Alrzab-lP/view?usp=sharing",
+    "https://drive.google.com/file/d/1M3CnbAXsOQQ4mdOl4bPtKxeP1Bm8vFhq/view?usp=sharing",
   socials: [
     { label: "GitHub", href: "https://github.com/archishmagoli", icon: "github" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/archishma-goli/", icon: "linkedin" },
